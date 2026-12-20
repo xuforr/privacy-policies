@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Reach</title>
+  <style>
+    :root {
+      --bg-color: #f8f9fa;
+      --card-bg: #ffffff;
+      --text-color: #202124;
+      --muted-color: #5f6368;
+      --border-color: #e0e0e0;
+      --accent-color: #1a73e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-color: #121212;
+        --card-bg: #1e1e1e;
+        --text-color: #e8eaed;
+        --muted-color: #9aa0a6;
+        --border-color: #3c4043;
+        --accent-color: #8ab4f8;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: var(--card-bg);
+      padding: 40px 48px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin-top: 0;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      background-color: var(--bg-color);
+      padding: 16px 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    .meta p {
+      margin: 4px 0;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 16px;
+      margin-bottom: 6px;
+    }
+    p {
+      margin: 10px 0;
+    }
+    ul {
+      margin: 8px 0 14px 0;
+      padding-left: 24px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 20px;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy for Reach</h1>
+
+    <div class="meta">
+      <p><strong>Effective Date:</strong> December 19, 2026</p>
+      <p><strong>App Name:</strong> Reach</p>
+      <p><strong>Package Name:</strong> com.xuforr.reach</p>
+      <p><strong>Contact:</strong> <a href="mailto:xin.xuforr@gmail.com">xin.xuforr@gmail.com</a></p>
+    </div>
+
+    <p>Reach (&ldquo;the App&rdquo;) is a fully offline one-handed floating cursor utility for Android. Your privacy is fundamental to the design of this App. This Privacy Policy explains what information the App accesses on your device, how it is used, and your rights.</p>
+
+    <h2>1. No Personal Data Collection</h2>
+    <p>Reach does not collect, store on external servers, sell, rent, or share any personal information, usage analytics, advertising identifiers, or diagnostic logs.</p>
+    <ul>
+      <li>The App does not request Android INTERNET permission and operates completely offline.</li>
+      <li>The App contains no advertisements, no advertising SDKs, and no third-party analytics or tracking SDKs.</li>
+    </ul>
+
+    <h2>2. AccessibilityService API Disclosure</h2>
+    <p>When you explicitly enable Reach in your device&rsquo;s Android Accessibility Settings, the App uses Android&rsquo;s AccessibilityService API solely to deliver its core one-handed reachability features:</p>
+    <ul>
+      <li>Displaying a floating activation hub and cursor overlay over other apps.</li>
+      <li>Performing user-initiated tap and gesture actions at the screen coordinates you aim at.</li>
+      <li>Executing optional system Quick Ring actions that you trigger (such as Back, Recent Apps, Screenshot, Lock Screen, Notification Shade, and Quick Settings).</li>
+    </ul>
+    <h3>Strict Privacy Safeguards:</h3>
+    <ul>
+      <li>Window content retrieval (<code>canRetrieveWindowContent</code>) is disabled. Reach cannot inspect UI trees or read screen text, passwords, messages, or form inputs.</li>
+      <li>Reach never records, stores, or transmits any data from the AccessibilityService API.</li>
+      <li>You can disable or revoke Accessibility access at any time in Android Settings &rarr; Accessibility &rarr; Reach.</li>
+    </ul>
+
+    <h2>3. On-Device Hardware &amp; System Capabilities</h2>
+    <p>All device capabilities accessed by Reach run strictly locally in real time and are never saved or transmitted:</p>
+    <ul>
+      <li><strong>Motion &amp; Pressure Sensors (Optional Firm Press Mode):</strong> If you select Firm press click mode, Reach reads on-device touch geometry and, where supported by hardware, local barometer and accelerometer sensors strictly in memory during an active gesture to detect intentional firm presses.</li>
+      <li><strong>Installed Launchable Apps List:</strong> Reach queries launchable apps locally on your device only so you can choose which apps to assign to optional Quick Ring shortcuts. This list never leaves your device.</li>
+      <li><strong>System Shortcuts &amp; Quick Tiles:</strong> Optional Quick Ring actions may toggle your device flashlight (<code>CameraManager</code> torch mode only&mdash;no photos or video are captured), display the system volume panel, or launch standard Android intents (such as Camera, Dialer, Messaging, Alarm, Calendar, or custom links you enter).</li>
+    </ul>
+
+    <h2>4. Local Data Storage</h2>
+    <p>Your customization preferences (such as cursor size, hub appearance, sensitivity, click mode, and Quick Ring shortcuts) are stored locally on your device using Android DataStore. These settings are deleted when you uninstall the App (subject to your device&rsquo;s standard Android Backup settings if enabled in your Google account).</p>
+
+    <h2>5. Third-Party Services &amp; Links</h2>
+    <p>If you configure a custom URL or app shortcut in the Quick Ring, tapping that shortcut opens the corresponding third-party app or website on your device. Those third-party apps and websites are governed by their own privacy policies.</p>
+
+    <h2>6. Children&rsquo;s Privacy</h2>
+    <p>Reach does not knowingly collect any personal information from anyone, including children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time if the App&rsquo;s functionality changes. Any updates will be posted on this page with an updated effective date.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or Reach&rsquo;s privacy practices, please contact:</p>
+    <p>Email: <a href="mailto:xin.xuforr@gmail.com">xuforr@gmail.com</a></p>
+  </main>
+</body>
+</html>
